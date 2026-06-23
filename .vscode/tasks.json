@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "cl.exe",
+            "args": [
+                "tgr.cpp",
+                "TileMap.cpp",
+                "MatrixRain.cpp",
+                "Enemy.cpp",
+                "Player.cpp",
+                "Game.cpp",
+                "/I", "C:/SFML-3.1.0/include",
+                "/link",
+                "/LIBPATH:C:/SFML-3.1.0/lib",
+                "sfml-graphics.lib",
+                "sfml-window.lib",
+                "sfml-system.lib"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$msCompile"]
+        }
+    ]
+}
